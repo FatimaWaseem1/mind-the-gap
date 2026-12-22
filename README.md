@@ -1,5 +1,3 @@
-# Mind-the-Gap-UCL-hackathon-
-Auto-claims TfL Tube delay refunds and saves them to a savings pot. Built at the UCL Entrepreneurs Hack Sprint.
 # Mind the Gap
 
 **Tube delay refunds that claim themselves, then land in your savings pot.**
@@ -25,7 +23,7 @@ Mind the Gap spots the delay, checks you're eligible, files the claim with one t
 - Demo controls to simulate disruptions and log delayed journeys
 
 ## Run it
-No build step. Open `index.html` in any browser, or visit the GitHub Pages link.
+No build step. Download `index.html` and open it in any browser.
 
 ## What's real and what's mocked
 | Part | Status |
